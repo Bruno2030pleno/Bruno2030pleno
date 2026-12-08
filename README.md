@@ -4,15 +4,14 @@
 
 Estudante de Desenvolvimento Full Stack, com foco em back-end. Aprendendo na prática, construindo projetos reais em Python.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ---
 
-## 📚 Tecnologias que estou aprendendo
+## 📚 Tecnologias que estou aprendendo — foco em back-end
 
-**Back-end:** Python · FastAPI · MySQL · Azure  
-**Front-end:** HTML · CSS · JavaScript  
-**Ferramentas:** Git · GitHub · Docker (em estudo)
+**Back-end:** Python · FastAPI · MySQL · Azure · Docker (em estudo)  
+**Ferramentas:** Git · GitHub
 
 ## 📌 Projetos
 
